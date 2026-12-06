@@ -1137,6 +1137,7 @@ footer {
 }
 
 
+
 /* ------------------------------
    ABOUT PAGE
 ------------------------------ */
@@ -1187,6 +1188,9 @@ footer {
     text-align: center;
 }
 
+
+/* SHARED ABOUT HEADINGS */
+
 .about-story-content h2,
 .about-romance-content h2,
 .about-closing h2 {
@@ -1195,6 +1199,9 @@ footer {
     font-weight: normal;
     margin: 12px 0 22px;
 }
+
+
+/* SHARED ABOUT PARAGRAPHS */
 
 .about-story-content p:not(.subtitle),
 .about-romance-content p:not(.subtitle),
@@ -1209,7 +1216,16 @@ footer {
 /* 낭만 SECTION */
 
 .about-romance {
-    padding: 30px 8% 45px;
+    background-image: linear-gradient(
+        rgba(250, 250, 248, 0.65),
+        rgba(250, 250, 248, 0.65)
+    ), url("photos/20260222_102450~13.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 55px 8% 50px;
 }
 
 .about-romance-content {
@@ -1242,7 +1258,8 @@ footer {
     }
 
     .about-romance {
-        padding: 25px 7% 35px;
+        padding: 40px 7% 35px;
+        background-position: center;
     }
 }
 

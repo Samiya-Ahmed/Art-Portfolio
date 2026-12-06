@@ -286,7 +286,6 @@ footer {
 
 /* ------------------------------
    RESPONSIVE DESIGN
-   Adjusts layout for smaller screens
 ------------------------------ */
 
 @media screen and (max-width: 850px) {
@@ -525,12 +524,10 @@ footer {
     gap: 15px;
 }
 
-/* Remove the default dropdown arrow */
 .faq-item summary::-webkit-details-marker {
     display: none;
 }
 
-/* Add a custom plus sign */
 .faq-item summary::after {
     content: "+";
     color: #5486a8;
@@ -538,7 +535,6 @@ footer {
     font-weight: normal;
 }
 
-/* Change plus sign to minus when opened */
 .faq-item[open] summary::after {
     content: "−";
 }
@@ -628,9 +624,9 @@ footer {
 }
 
 
-
-/* PHOTOGRAPHY PAGE */
-
+/* ------------------------------
+   PHOTOGRAPHY PAGE
+------------------------------ */
 
 .photography-intro {
     background-image: linear-gradient(
@@ -648,7 +644,6 @@ footer {
     padding: 60px 25px;
 }
 
-
 .photography-intro h1 {
     font-family: Georgia, serif;
     font-size: 42px;
@@ -661,6 +656,7 @@ footer {
     line-height: 1.8;
     color: #666666;
 }
+
 
 /* CATEGORY SECTION */
 
@@ -731,9 +727,11 @@ footer {
     font-size: 14px;
 }
 
+
 /* RESPONSIVE DESIGN */
 
 @media (max-width: 750px) {
+
     .photo-category-grid {
         grid-template-columns: 1fr;
         gap: 25px;
@@ -753,6 +751,7 @@ footer {
 }
 
 @media (max-width: 500px) {
+
     .photography-intro h1 {
         font-size: 34px;
     }
@@ -767,9 +766,9 @@ footer {
 }
 
 
-
-/* CATEGORY GALLERY PAGES */
-
+/* ------------------------------
+   CATEGORY GALLERY PAGES
+------------------------------ */
 
 .gallery-intro {
     background-image: linear-gradient(
@@ -800,7 +799,8 @@ footer {
     color: #666666;
 }
 
-/* BY THE WATER INTRODUCTION */
+
+/* INDIVIDUAL GALLERY INTRODUCTIONS */
 
 .water-intro {
     background-image: linear-gradient(
@@ -809,13 +809,6 @@ footer {
     ), url("photos/20250524_121712.jpg");
 }
 
-.photo-gallery {
-    padding: 45px 8% 85px;
-    background-color: #edf3f6;
-}
-
-/* CHASING LIGHT INTRODUCTION */
-
 .light-intro {
     background-image: linear-gradient(
         rgba(250, 250, 248, 0.65),
@@ -823,13 +816,19 @@ footer {
     ), url("photos/20251202_152059~2.jpg");
 }
 
-/* IN THE GREEN INTRODUCTION */
-
 .green-intro {
     background-image: linear-gradient(
         rgba(250, 250, 248, 0.65),
         rgba(250, 250, 248, 0.65)
     ), url("photos/20261001_162926~3.jpg");
+}
+
+
+/* PHOTO GALLERY SECTION */
+
+.photo-gallery {
+    padding: 45px 8% 85px;
+    background-color: #edf3f6;
 }
 
 
@@ -874,15 +873,51 @@ footer {
     color: #666666;
 }
 
-.gallery-item .photo-date {
+
+/* ------------------------------
+   CONSISTENT DATE STYLING
+   Photography, Drawing, Painting,
+   and Shop Pages
+------------------------------ */
+
+.gallery-item .photo-date,
+.shop-product-info .photo-date,
+.shop-product-info h3 + p {
     font-size: 13px;
+    line-height: 1.7;
     color: #5486a8;
     margin: 0 0 12px;
 }
 
-/* RESPONSIVE DESIGN */
+
+/* ------------------------------
+   AVAILABLE FOR PRINT
+------------------------------ */
+
+.print-link {
+    margin: 12px 0 0;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.print-link a {
+    color: #8a7656;
+    font-size: 12px;
+    font-weight: normal;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.print-link a:hover {
+    color: #6f5b40;
+    text-decoration: underline;
+}
+
+
+/* RESPONSIVE GALLERY DESIGN */
 
 @media (max-width: 750px) {
+
     .gallery-grid {
         columns: 1;
     }
@@ -893,6 +928,7 @@ footer {
 }
 
 @media (max-width: 500px) {
+
     .gallery-intro h1 {
         font-size: 34px;
     }
@@ -903,7 +939,9 @@ footer {
 }
 
 
-/* ENLARGED PHOTO VIEWER */
+/* ------------------------------
+   ENLARGED PHOTO VIEWER
+------------------------------ */
 
 .lightbox {
     display: none;
@@ -955,9 +993,11 @@ footer {
     color: #9bbbd0;
 }
 
-/* MOBILE */
+
+/* MOBILE LIGHTBOX */
 
 @media (max-width: 500px) {
+
     .lightbox {
         padding: 15px;
     }
@@ -968,9 +1008,10 @@ footer {
     }
 }
 
-/* ART GALLERY INTRODUCTION */
 
-/* ART GALLERY INTRODUCTION */
+/* ------------------------------
+   ART GALLERY INTRODUCTION
+------------------------------ */
 
 .art-intro {
     background-image: linear-gradient(
@@ -1001,6 +1042,7 @@ footer {
     color: #666666;
 }
 
+
 /* DRAWING GALLERY HEADER */
 
 .drawing-intro {
@@ -1014,6 +1056,7 @@ footer {
     background-repeat: no-repeat;
 }
 
+
 /* PAINTING GALLERY HEADER */
 
 .painting-intro {
@@ -1025,4 +1068,414 @@ footer {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+}
+
+
+/* ------------------------------
+   SHOP PAGE
+------------------------------ */
+
+/* SHOP INTRODUCTION */
+
+.shop-intro {
+    background-image: linear-gradient(
+        rgba(250, 250, 248, 0.65),
+        rgba(250, 250, 248, 0.65)
+    ), url("photos/20250524_162805~3.jpg");
+
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+
+    text-align: center;
+    max-width: none;
+    margin: 0;
+    padding: 65px 25px 55px;
+}
+
+.shop-intro h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: normal;
+    margin: 12px 0 18px;
+}
+
+.shop-intro p:not(.subtitle) {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #666666;
+}
+
+
+/* SHOP CATEGORIES */
+
+.shop-categories {
+    padding: 65px 8% 80px;
+}
+
+.shop-categories .photo-category-grid {
+    margin-top: 40px;
+}
+
+
+/* RESPONSIVE SHOP DESIGN */
+
+@media (max-width: 750px) {
+
+    .shop-categories {
+        padding: 45px 6% 65px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .shop-intro h1 {
+        font-size: 34px;
+    }
+}
+
+
+/* ------------------------------
+   ABOUT PAGE
+------------------------------ */
+
+/* ABOUT INTRODUCTION */
+
+.about-intro {
+    background-image: linear-gradient(
+        rgba(250, 250, 248, 0.65),
+        rgba(250, 250, 248, 0.65)
+    ), url("photos/received_531209373107209 (1).jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    text-align: center;
+    max-width: none;
+    margin: 0;
+    padding: 65px 25px 55px;
+}
+
+.about-intro h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: normal;
+    margin: 12px 0 18px;
+}
+
+.about-intro p:not(.subtitle) {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #666666;
+}
+
+
+/* ABOUT STORY */
+
+.about-story {
+    padding: 45px 8% 30px;
+}
+
+.about-story-content {
+    max-width: 780px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about-story-content h2,
+.about-romance-content h2,
+.about-closing h2 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: normal;
+    margin: 12px 0 22px;
+}
+
+.about-story-content p:not(.subtitle),
+.about-romance-content p:not(.subtitle),
+.about-closing p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #666666;
+    margin: 0 0 20px;
+}
+
+
+/* 낭만 SECTION */
+
+.about-romance {
+    padding: 30px 8% 45px;
+}
+
+.about-romance-content {
+    max-width: 780px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+/* ABOUT CLOSING */
+
+.about-closing {
+    background-color: #edf3f6;
+    text-align: center;
+    padding: 45px 8% 55px;
+}
+
+.about-closing p {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+
+/* RESPONSIVE ABOUT PAGE */
+
+@media (max-width: 750px) {
+
+    .about-story {
+        padding: 35px 7% 25px;
+    }
+
+    .about-romance {
+        padding: 25px 7% 35px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .about-intro h1 {
+        font-size: 34px;
+    }
+
+    .about-story-content h2,
+    .about-romance-content h2,
+    .about-closing h2 {
+        font-size: 27px;
+    }
+
+    .about-quote {
+        font-size: 24px;
+    }
+}
+
+
+/* ------------------------------
+   INDIVIDUAL SHOP COLLECTION PAGES
+------------------------------ */
+
+/* SHOP PAGE INTRODUCTION */
+
+.shop-collection-intro {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    text-align: center;
+    max-width: none;
+    margin: 0;
+    padding: 65px 25px 55px;
+}
+
+
+/* INDIVIDUAL SHOP PAGE BACKGROUNDS */
+
+.photography-prints-intro {
+    background-image: linear-gradient(
+        rgba(250, 250, 248, 0.65),
+        rgba(250, 250, 248, 0.65)
+    ), url("photos/1000104163.jpg");
+}
+
+.art-prints-intro {
+    background-image: linear-gradient(
+        rgba(250, 250, 248, 0.65),
+        rgba(250, 250, 248, 0.65)
+    ), url("photos/AISelect_20261205_014500_Instagram.jpg");
+}
+
+.crochet-intro {
+    background-image: linear-gradient(
+        rgba(250, 250, 248, 0.65),
+        rgba(250, 250, 248, 0.65)
+    ), url("photos/1000104421.jpg");
+}
+
+.shop-collection-intro h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: normal;
+    margin: 12px 0 18px;
+}
+
+.shop-collection-intro p:not(.subtitle) {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #666666;
+}
+
+
+/* PRODUCT SECTION */
+
+.shop-products-section {
+    padding: 65px 8% 70px;
+}
+
+
+/* SORTING OPTIONS */
+
+.shop-sort-bar {
+    max-width: 1100px;
+    margin: 35px auto 25px;
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+}
+
+.shop-sort-bar label {
+    font-size: 14px;
+    color: #555555;
+}
+
+.shop-sort-bar select {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #333333;
+
+    background-color: #fafaf8;
+    border: 1px solid #dddddd;
+
+    padding: 10px 12px;
+    cursor: pointer;
+}
+
+
+/* PRODUCT GRID */
+
+.shop-product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 8px;
+    column-gap: 35px;
+    row-gap: 35px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+/* PRODUCT CARDS */
+
+.shop-product-card {
+    align-self: start;
+    background-color: #ffffff;
+}
+
+.shop-product-image {
+    width: 100%;
+}
+
+.shop-product-image a {
+    display: block;
+    cursor: zoom-in;
+}
+
+.shop-product-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.shop-product-info {
+    padding: 22px 22px 25px;
+}
+
+.shop-product-info h3 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: normal;
+    margin: 0 0 10px;
+}
+
+.shop-product-info p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #666666;
+}
+
+.shop-product-price {
+    color: #5486a8 !important;
+    font-size: 16px !important;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.shop-product-link {
+    display: inline-block;
+    color: #5486a8;
+    text-decoration: none;
+    font-size: 14px;
+
+    border-bottom: 1px solid #5486a8;
+    padding-bottom: 4px;
+
+    transition: color 0.3s;
+}
+
+.shop-product-link:hover {
+    color: #3d6989;
+}
+
+
+/* BACK TO SHOP */
+
+.shop-back-section {
+    text-align: center;
+    padding: 0 20px 65px;
+}
+
+.shop-back-link {
+    color: #5486a8;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.shop-back-link:hover {
+    color: #3d6989;
+}
+
+
+/* RESPONSIVE SHOP DESIGN */
+
+@media (max-width: 850px) {
+
+    .shop-product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+
+    .shop-collection-intro h1 {
+        font-size: 34px;
+    }
+
+    .shop-products-section {
+        padding: 45px 6% 55px;
+    }
+
+    .shop-product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .shop-sort-bar {
+        margin-top: 25px;
+    }
 }
